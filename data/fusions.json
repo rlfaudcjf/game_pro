@@ -1,0 +1,291 @@
+{
+  "version": "0.1",
+  "fusions": [
+    {
+      "id": "cavalry",
+      "materials": [
+        "spearman",
+        "scout"
+      ],
+      "name_ko": "기마병",
+      "ring": "outer",
+      "attack": "진형 바깥을 크게 한 바퀴 돌며 돌격, 경로의 적 전부 타격",
+      "stats": {
+        "damage": 45,
+        "cooldown": 3.0,
+        "range": 5.0,
+        "pierce": 99,
+        "knockback": 1.0
+      }
+    },
+    {
+      "id": "heavy_infantry",
+      "materials": [
+        "spearman",
+        "shieldbearer"
+      ],
+      "name_ko": "중장보병",
+      "ring": "outer",
+      "attack": "넓은 범위 밀쳐내기 + 바깥 방향 관통 찌르기",
+      "stats": {
+        "damage": 28,
+        "cooldown": 1.4,
+        "area": 2.2,
+        "range": 2.6,
+        "knockback": 1.8
+      }
+    },
+    {
+      "id": "hunter",
+      "materials": [
+        "archer",
+        "scout"
+      ],
+      "name_ko": "사냥꾼",
+      "ring": "inner",
+      "attack": "적에게 표식(받는 피해 +25%)을 남기고 추적 화살 3발",
+      "stats": {
+        "damage": 16,
+        "cooldown": 0.9,
+        "range": 7.0,
+        "count": 3,
+        "mark_vulnerable_pct": 25
+      }
+    },
+    {
+      "id": "arcane_archer",
+      "materials": [
+        "archer",
+        "mage"
+      ],
+      "name_ko": "마궁사",
+      "ring": "inner",
+      "attack": "맞으면 폭발하는 화살 2발",
+      "stats": {
+        "damage": 20,
+        "cooldown": 1.0,
+        "range": 7.0,
+        "count": 2,
+        "area": 1.2
+      }
+    },
+    {
+      "id": "guardian_knight",
+      "materials": [
+        "shieldbearer",
+        "medic"
+      ],
+      "name_ko": "수호기사",
+      "ring": "any",
+      "attack": "밀쳐내기 + 15초마다 단장 보호막(피해 30 흡수)",
+      "stats": {
+        "damage": 14,
+        "cooldown": 1.6,
+        "area": 2.0,
+        "knockback": 1.5,
+        "shield": 30,
+        "shield_cooldown": 15
+      }
+    },
+    {
+      "id": "witch_doctor",
+      "materials": [
+        "mage",
+        "medic"
+      ],
+      "name_ko": "주술의",
+      "ring": "inner",
+      "attack": "저주 장판(초당 8, 이동 속도 -30%) + 진형 전체 공격 속도 +8%",
+      "stats": {
+        "damage": 8,
+        "cooldown": 3.0,
+        "range": 6.0,
+        "area": 2.0,
+        "duration": 3.0,
+        "slow_pct": 30,
+        "aura_attack_speed_pct": 8
+      }
+    },
+    {
+      "id": "master_spear",
+      "materials": [
+        "spearman",
+        "spearman"
+      ],
+      "name_ko": "장창대",
+      "ring": "outer",
+      "attack": "길이 4 m 창으로 3방향 동시 찌르기",
+      "stats": {
+        "damage": 34,
+        "cooldown": 1.0,
+        "range": 4.0,
+        "count": 3,
+        "pierce": 99
+      }
+    },
+    {
+      "id": "iron_wall",
+      "materials": [
+        "shieldbearer",
+        "shieldbearer"
+      ],
+      "name_ko": "철벽",
+      "ring": "outer",
+      "attack": "몸막기 범위가 바깥쪽 원 틈을 거의 메움 + 강한 밀쳐내기",
+      "stats": {
+        "damage": 18,
+        "cooldown": 1.4,
+        "area": 2.5,
+        "knockback": 2.5
+      }
+    },
+    {
+      "id": "shadow_blade",
+      "materials": [
+        "scout",
+        "scout"
+      ],
+      "name_ko": "그림자검객",
+      "ring": "outer",
+      "attack": "한 번 돌진에 최대 5명 연속 베기",
+      "stats": {
+        "damage": 32,
+        "cooldown": 1.4,
+        "range": 5.0,
+        "count": 5
+      }
+    },
+    {
+      "id": "master_archer",
+      "materials": [
+        "archer",
+        "archer"
+      ],
+      "name_ko": "명궁",
+      "ring": "inner",
+      "attack": "관통 화살 5발 연사",
+      "stats": {
+        "damage": 14,
+        "cooldown": 0.55,
+        "range": 8.0,
+        "count": 5,
+        "pierce": 2
+      }
+    },
+    {
+      "id": "archmage",
+      "materials": [
+        "mage",
+        "mage"
+      ],
+      "name_ko": "대술사",
+      "ring": "inner",
+      "attack": "폭발 3회 연속 (서로 다른 밀집 지점)",
+      "stats": {
+        "damage": 30,
+        "cooldown": 2.2,
+        "range": 7.0,
+        "count": 3,
+        "area": 2.0
+      }
+    },
+    {
+      "id": "chief_medic",
+      "materials": [
+        "medic",
+        "medic"
+      ],
+      "name_ko": "군의관",
+      "ring": "inner",
+      "attack": "단장 크게 회복 + 진형 전체 공격 속도 +12%",
+      "stats": {
+        "heal": 12,
+        "cooldown": 4.0,
+        "aura_attack_speed_pct": 12,
+        "aura_area": "all"
+      }
+    }
+  ],
+  "hidden_fusions": [
+    {
+      "id": "shadow_mage",
+      "materials": [
+        "mage",
+        "scout"
+      ],
+      "name_ko": "그림자술사",
+      "ring": "inner",
+      "unlock": "승급한 술사 + 승급한 척후병으로 합체",
+      "attack": "적 무리 사이로 순간이동하며 연쇄 폭발",
+      "stats": {}
+    },
+    {
+      "id": "rampart_archer",
+      "materials": [
+        "shieldbearer",
+        "archer"
+      ],
+      "name_ko": "성벽궁수",
+      "ring": "any",
+      "unlock": "방패병과 궁수를 같은 원 이웃 칸에 5분 이상 배치",
+      "attack": "주변을 밀쳐낸 뒤, 밀려난 적에게 화살 일제 사격",
+      "stats": {}
+    }
+  ],
+  "joint_skills": [
+    {
+      "id": "joint_cavalry",
+      "pair": [
+        "spearman",
+        "scout"
+      ],
+      "name_ko": "협공 돌격",
+      "effect": "척후병이 표식 → 창병 2명분 찌르기가 표식 대상으로"
+    },
+    {
+      "id": "joint_heavy",
+      "pair": [
+        "spearman",
+        "shieldbearer"
+      ],
+      "name_ko": "창방진",
+      "effect": "3초 동안 두 용병 사이 틈을 막고 닿는 적에게 지속 피해"
+    },
+    {
+      "id": "joint_hunter",
+      "pair": [
+        "archer",
+        "scout"
+      ],
+      "name_ko": "표식 사냥",
+      "effect": "가장 HP가 높은 적에게 표식 → 5초 동안 받는 피해 +40%"
+    },
+    {
+      "id": "joint_arcane",
+      "pair": [
+        "archer",
+        "mage"
+      ],
+      "name_ko": "불화살 비",
+      "effect": "넓은 범위에 불화살 10발이 쏟아짐"
+    },
+    {
+      "id": "joint_guardian",
+      "pair": [
+        "shieldbearer",
+        "medic"
+      ],
+      "name_ko": "철벽",
+      "effect": "2초 동안 단장 피해 무효"
+    },
+    {
+      "id": "joint_witch",
+      "pair": [
+        "mage",
+        "medic"
+      ],
+      "name_ko": "정화의 원",
+      "effect": "단장 주변 적 이동 속도 -50% (3초) + 단장 HP 5 회복"
+    }
+  ]
+}

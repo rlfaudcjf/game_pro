@@ -1,0 +1,51 @@
+{
+  "version": "0.1",
+  "commander": {
+    "max_hp": 100,
+    "move_speed": 4.0,
+    "pickup_radius": 2.0,
+    "invuln_after_hit": 0.5
+  },
+  "rings": {
+    "inner": {
+      "radius": 1.5,
+      "slots_start": 2,
+      "slots_max": 3,
+      "rotation_deg_per_sec": 0,
+      "bonus": {
+        "range_pct": 20
+      }
+    },
+    "outer": {
+      "radius": 3.0,
+      "slots_start": 3,
+      "slots_max": 5,
+      "rotation_deg_per_sec": 30,
+      "bonus": {
+        "melee_damage_pct": 20
+      },
+      "contact_knockback": 0.5
+    }
+  },
+  "formation_edit": {
+    "time_scale": 0.25,
+    "cooldown_sec": 20,
+    "reposition_sec": 1.0,
+    "presets": 2
+  },
+  "joint_skill_interval_sec": 10,
+  "level_curve": {
+    "formula": "5 + (level - 1) * 6"
+  },
+  "round": {
+    "count": 5,
+    "length_sec": 240,
+    "event_wave_at": 90,
+    "elite_at": 180,
+    "boss_at": 240,
+    "max_enemies_on_screen": 300
+  },
+  "fusion": {
+    "min_level": 5
+  }
+}

@@ -1,0 +1,175 @@
+{
+  "version": "0.1",
+  "enemies": [
+    {
+      "id": "swarmer",
+      "name_ko": "무리병",
+      "type": "swarm",
+      "hp": 10,
+      "speed": 2.2,
+      "contact_damage": 5,
+      "xp": 1,
+      "knockback_resist_pct": 0,
+      "special": "",
+      "from_round": 1
+    },
+    {
+      "id": "brute",
+      "name_ko": "거한",
+      "type": "tank",
+      "hp": 80,
+      "speed": 1.2,
+      "contact_damage": 10,
+      "xp": 5,
+      "knockback_resist_pct": 70,
+      "special": "",
+      "from_round": 2
+    },
+    {
+      "id": "slinger",
+      "name_ko": "투척병",
+      "type": "ranged",
+      "hp": 20,
+      "speed": 1.8,
+      "contact_damage": 4,
+      "xp": 2,
+      "knockback_resist_pct": 0,
+      "special": "5 m 거리를 유지하며 3초마다 투사체(피해 6)",
+      "from_round": 2
+    },
+    {
+      "id": "charger",
+      "name_ko": "돌격병",
+      "type": "charger",
+      "hp": 35,
+      "speed": 1.8,
+      "contact_damage": 8,
+      "xp": 3,
+      "knockback_resist_pct": 30,
+      "special": "1초 예고(빨간 선) 후 9 m/초 직선 돌진(피해 15), 쿨다운 5초",
+      "from_round": 3
+    },
+    {
+      "id": "splitter",
+      "name_ko": "분열체",
+      "type": "splitter",
+      "hp": 30,
+      "speed": 2.0,
+      "contact_damage": 6,
+      "xp": 1,
+      "knockback_resist_pct": 0,
+      "special": "죽으면 작은 분열체 3마리(HP 6, 경험치 1) 생성",
+      "from_round": 4
+    }
+  ],
+  "round_scaling": {
+    "hp_mult": [
+      1.0,
+      1.8,
+      3.0,
+      4.8,
+      7.5
+    ],
+    "damage_mult": [
+      1.0,
+      1.2,
+      1.4,
+      1.6,
+      1.8
+    ],
+    "note": "라운드(1~5)별 일반 적 능력치 배율"
+  },
+  "elites": {
+    "rule": "일반 적 유형 중 하나를 골라 HP ×12, 크기 ×1.8, 넉백 저항 80%, 특수 능력 1개 추가",
+    "drops": [
+      "금화 10~15",
+      "큰 경험치 구슬 2",
+      "보물 상자"
+    ],
+    "traits": [
+      {
+        "id": "enraged",
+        "name_ko": "광폭",
+        "effect": "HP 50% 이하에서 이동 속도 +50%"
+      },
+      {
+        "id": "summoner",
+        "name_ko": "호출",
+        "effect": "10초마다 무리병 6마리 소환"
+      },
+      {
+        "id": "armored",
+        "name_ko": "중갑",
+        "effect": "받는 피해 -30%, 이동 속도 -20%"
+      },
+      {
+        "id": "leaper",
+        "name_ko": "도약",
+        "effect": "8초마다 단장 위치로 도약 (1.5초 예고)"
+      }
+    ]
+  },
+  "bosses": [
+    {
+      "id": "boss_r1",
+      "round": 1,
+      "name_ko": "무리의 우두머리 (가제)",
+      "hp": 1500,
+      "speed": 1.5,
+      "contact_damage": 15,
+      "patterns": [
+        "8초마다 무리병 12마리 원형 소환",
+        "HP 50%에서 이동 속도 +30%"
+      ]
+    },
+    {
+      "id": "boss_r2",
+      "round": 2,
+      "name_ko": "탄막 사수 (가제)",
+      "hp": 3000,
+      "speed": 1.2,
+      "contact_damage": 18,
+      "patterns": [
+        "6초마다 투사체 16발 원형 발사(피해 8)",
+        "3발씩 단장 조준 사격"
+      ]
+    },
+    {
+      "id": "boss_r3",
+      "round": 3,
+      "name_ko": "돌진 괴수 (가제)",
+      "hp": 5000,
+      "speed": 1.6,
+      "contact_damage": 22,
+      "patterns": [
+        "1.5초 예고 후 3연속 돌진(피해 25)",
+        "돌진 후 2초 기절 — 공격 기회"
+      ]
+    },
+    {
+      "id": "boss_r4",
+      "round": 4,
+      "name_ko": "소환술사 (가제)",
+      "hp": 8000,
+      "speed": 1.0,
+      "contact_damage": 20,
+      "patterns": [
+        "10초마다 정예 1마리 소환",
+        "소환물이 있는 동안 받는 피해 -50%"
+      ]
+    },
+    {
+      "id": "boss_r5",
+      "round": 5,
+      "name_ko": "최종 보스 (가제)",
+      "hp": 20000,
+      "speed": 1.4,
+      "contact_damage": 25,
+      "patterns": [
+        "1페이즈(100~60%): 원형 탄막 + 돌진",
+        "2페이즈(60~25%): 진형 바깥쪽 원을 노리는 포위 소환",
+        "3페이즈(25~0%): 모든 패턴 가속, 화면 가장자리부터 좁아지는 영역"
+      ]
+    }
+  ]
+}
