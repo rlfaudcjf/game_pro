@@ -1,0 +1,4 @@
+# Godot cache
+.godot/
+# Python
+__pycache__/
